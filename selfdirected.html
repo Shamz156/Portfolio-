@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Self Directed Brief</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#edf6ff;
+  color:#102542;
+}
+
+/* NAV */
+
+.nav{
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:30px 8%;
+  position:fixed;
+  top:0;
+  background:rgba(237,246,255,0.9);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:800;
+  color:#1b3b5f;
+}
+
+.nav a{
+  text-decoration:none;
+  color:#1b3b5f;
+  font-weight:600;
+}
+
+/* HERO */
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:140px 8%;
+}
+
+.hero-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  width:100%;
+  align-items:center;
+}
+
+.hero-box{
+  background:linear-gradient(135deg,#d8ebff,#b9d8ff);
+  padding:60px;
+  border-radius:35px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.tag{
+  display:inline-block;
+  padding:10px 18px;
+  border-radius:50px;
+  background:white;
+  color:#457b9d;
+  font-size:14px;
+  font-weight:600;
+  margin-bottom:25px;
+}
+
+.hero-box h1{
+  font-size:75px;
+  line-height:0.95;
+  margin-bottom:20px;
+}
+
+.hero-box p{
+  font-size:18px;
+  line-height:1.6;
+  margin-bottom:30px;
+  color:#3b4f68;
+}
+
+.hero-btn{
+  display:inline-block;
+  padding:14px 28px;
+  background:#1b3b5f;
+  color:white;
+  text-decoration:none;
+  border-radius:50px;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.hero-btn:hover{
+  background:#102542;
+}
+
+/* BIG TEXT */
+
+.big-text h2{
+  font-size:120px;
+  line-height:0.9;
+  color:transparent;
+  -webkit-text-stroke:2px #9cc9ff;
+}
+
+.big-text .fill{
+  color:#7bb7ff;
+  opacity:0.2;
+  -webkit-text-stroke:0;
+}
+
+/* CONTENT */
+
+.content{
+  padding:0 8% 100px;
+}
+
+.section{
+  background:white;
+  padding:40px;
+  border-radius:25px;
+  margin-bottom:35px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.section h2{
+  font-size:35px;
+  margin-bottom:20px;
+  color:#1b3b5f;
+}
+
+.section p{
+  line-height:1.9;
+  color:#4b5f77;
+}
+
+/* IMAGE GRID */
+
+.image-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+  margin-top:25px;
+}
+
+.image-grid img{
+  width:100%;
+  border-radius:20px;
+  object-fit:cover;
+}
+
+/* FOOTER */
+
+footer{
+  background:#d8ebff;
+  text-align:center;
+  padding:80px 8%;
+}
+
+footer p{
+  color:#42556d;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.hero-grid{
+  grid-template-columns:1fr;
+}
+
+.hero-box h1{
+  font-size:55px;
+}
+
+.big-text h2{
+  font-size:70px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="nav">
+
+<div class="logo">✦ SHAMENA</div>
+
+<a href="index.html">Back Home</a>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-grid">
+
+<div class="hero-box">
+
+<span class="tag">Self Directed Brief</span>
+
+<h1>SELF<br>DIRECTED</h1>
+
+<p>
+An independent creative project exploring emotional
+storytelling, symbolism and personal transformation
+through illustration and digital design.
+</p>
+
+<a href="#illustrations" class="hero-btn">
+View Project
+</a>
+
+</div>
+
+<div class="big-text">
+<h2 class="fill">BECOMING</h2>
+<h2>BECOMING</h2>
+<h2>BECOMING</h2>
+</div>
+
+</div>
+
+</section>
+
+<section class="content">
+
+<div class="section">
+
+<h2>Project Research</h2>
+
+<p>
+I researched emotional illustration, symbolic imagery
+and inspirational visual communication to develop my
+ideas. I explored how storytelling through imagery,
+composition and typography can create emotional
+connection and communicate positive messages through
+digital design.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>Development Process</h2>
+
+<p>
+During development, I experimented with illustration,
+layout, typography and digital composition to create
+a calm and reflective visual identity. I explored
+symbolism through the caterpillar and butterfly to
+represent growth, transformation and becoming a
+stronger version of yourself.
+</p>
+
+<div class="image-grid" id="illustrations">
+
+<img src="photos/self1.png" alt="You are not stuck illustration">
+
+<img src="photos/self2.png" alt="You are becoming illustration">
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>About The Project</h2>
+
+<p>
+The Self Directed Brief project focused on personal
+expression, emotional storytelling and symbolic
+visual communication through illustration and digital
+design. The aim of the project was to create a
+meaningful visual outcome that explored themes of
+growth, transformation and self-development. I wanted
+the project to communicate a positive message about
+change and becoming a stronger version of yourself.
+
+<br><br>
+
+For this brief, I researched symbolism within visual
+communication, emotional illustration and inspirational
+design concepts. I explored how imagery and composition
+can create emotional connection and communicate deeper
+meanings to an audience. The butterfly became a central
+symbol within my project because it represents
+transformation, freedom and personal growth.
+
+<br><br>
+
+During the development process, I experimented with
+illustration, typography and layout design to create
+a calm and reflective visual identity. I used the image
+of a caterpillar looking into a mirror to symbolise the
+journey of self-growth and transformation. The mirror
+reflection showing a butterfly represents hope, progress
+and becoming something greater over time. I also used
+minimal colours and soft tones to create a clean and
+thoughtful aesthetic.
+
+<br><br>
+
+The final outcome combined illustration, symbolism and
+digital composition to create a visually emotional and
+inspirational design. The phrases “You are not stuck”
+and “You are becoming” were included to reinforce the
+message of growth and positive transformation. This
+project helped me improve my skills in illustration,
+visual storytelling, typography and conceptual design.
+It also allowed me to explore more personal and emotional
+approaches within creative practice while developing
+confidence in communicating meaning through imagery.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© Shamena Thanarajah Portfolio</p>
+
+</footer>
+
+</body>
+</html>
